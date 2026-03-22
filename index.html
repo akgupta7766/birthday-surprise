@@ -1387,7 +1387,7 @@ function runCd() {
   if (DEV_UNLOCK) { triggerUnlock(); return; }
   const yr = (now.getMonth() > 7 || (now.getMonth() === 7 && now.getDate() >= 11))
     ? now.getFullYear() : now.getFullYear();
-  const bd = new Date(2026, 2, 22, 15, 5, 0);
+  const bd = new Date(2026, 7, 11, 0, 0, 0);
   const diff = bd - now;
   if (diff <= 0) {
     if (finalShown) document.getElementById('final-countdown').classList.remove('show');
